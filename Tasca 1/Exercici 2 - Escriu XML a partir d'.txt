@@ -1,0 +1,68 @@
+Exercici 2 - Escriu XML a partir d'una descripció (2 punts)
+
+Escriu un document XML ben format que representi la informació següent. No et donen el codi; l'has de crear tu tot partint de zero.
+
+Descripció
+
+Un catàleg de pel·lícules d'una plataforma de streaming conté tres pel·lícules. Cada pel·lícula té:
+
+Un identificador únic (atribut).
+
+Un títol.
+
+L'any d'estrena (valor enter).
+
+El gènere.
+
+La durada en minuts, amb una unitat explícita.
+
+Una llista de fins a tres actors principals.
+
+----------------------------------------------------------------------
+<? Xml versión = “1.0” encoding = “UTF-8” standalone = “yes”?>
+
+<catálogo>
+
+<película = “P01”>
+
+  <título>El Laberinto del Fauno</título>
+
+  <fecha_de_publicación año=”2006”/>
+
+  <género>Fantasía</género>
+
+  <duración min=”118”/>
+
+   <actor_principal_1=”Ivana Baquero”  actor_principal_2=”Sergi López”> 
+
+</película>
+
+<película=”P02”>
+
+  <título>Societat Morta</título>
+
+  <fecha_de_publicación año=”1989”/>
+
+  <género>Drama</género>
+
+  <duración min=”128”/>
+
+   <actor_principal_1=”Robin Williams”  actor_principal_2=”Ethan Hawke” actor_principal_3=”Robert Sean Leonard”> 
+
+</película>
+
+<película=”P03”>
+
+  <título>Interstellar</título>
+
+  <fecha_de_publicación año=”2014”/>
+
+  <género>Ciencia Ficción</género>
+
+  <duración min=”169”/>
+
+   <actor_principal_1=”Matthew Mcconaughey”  actor_principal_2=Anne Hathaway”> 
+
+</película>
+
+</catálogo>
