@@ -1,0 +1,168 @@
+/* Estilo del encabezado, fondo verde, color del texto beig, espacio entre titulo y enlaces y margen de texto, que no de fondo  */
+
+header.flex-container {
+	display: flex;
+	background-color: #354B3C;
+	color: #F5F1E8;
+	margin: 0;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+	box-sizing: border-box;
+	padding-left: 15px;
+	padding-right: 15px;
+
+}
+
+/* Estilo de los enlaces del header, alineados a la derecha de la pagina y centrados a la misma altura que el título. Sin viñetas y con un espacio de 30px entre cada enlace */
+ul.flex-container {
+	display: flex;
+	text-align: right;
+	justify-content: space-between;
+	gap: 25px;
+	list-style-type: none;
+}
+/* color de los enlaces del header cuando el ratón no está encima  */
+header a {
+	color: white;
+}
+/* color de los enlaces con el ratón encima  */
+a:hover {
+	color: #B76E45;
+}
+/* color de los enlaces del section cuando el ratón no está encima */
+section a { 
+	color: brown;
+}
+/* enlaces del section sin viñetas */
+section ul {
+	list-style-type: none;
+}
+/* listado de recursos naturales con viñetas numéricas y en un flex container para centrarlas horizontalmente en la página a la misma anchura del dispositivo */
+
+section ul.flex-container { 
+	display: flex;
+	list-style-type: decimal;
+	justify-content: space-between;
+	align-items: center;
+	width: 90%;
+	box-sizing: border-box;
+	text-align: center;
+	margin: 5%;
+	padding: 0%;
+
+}
+
+img {
+	width: 100%;
+	height: auto;
+	box-sizing: border-box;
+	object-fit: cover;
+
+}
+/* listado de patrimonios naturales, con sombra gris, uno al lado del otro, con la imagen del mismo tamaño al 30% */
+
+section ul.flex-container li {
+	width: 30%;
+	height: auto;
+	flex-wrap: nowrap;
+	box-shadow: 2px 4px 8px lightgray;
+	box-sizing: border-box;
+
+}
+/* footer centrado con el mismo color de fondo y letra que el head */
+
+footer {
+
+	text-align: center;
+	background-color: #354B3C;
+	color: #F5F1E8;
+	width: 100%;
+} 
+/* enlace del footer blanco cuando el ratón no está encima */
+
+footer a {
+
+	color: white;
+}
+
+section figure {
+	text-align: center;
+}
+
+video {
+
+	width: 50%;
+	height: auto;
+}
+
+/* diseño de los enlaces de "recursos" */
+.caja {
+	display: flex;
+	margin: 5%;
+	justify-content: space-between;
+	width: 85%;
+	box-sizing: border-box;
+	padding-left: 15px;
+	padding-right: 15px;
+	box-shadow: 2px 4px 8px lightgray;
+	
+}
+
+/* fondo de la página */
+
+body {
+
+	background-color: #F5E6D3;
+}
+
+/* diseño de la tabla */
+
+table th,td {
+	border: 1px solid gray;
+	box-shadow: 2px 4px 8px lightgray;
+}
+/* tabla centrada en la página */
+table {
+	margin: auto;
+	width: 90%;
+}
+
+/* encabezado de la tabla centrado con fondo verde y letra blanca */
+th { 
+	text-align: center;
+	background-color: #354B3C; 
+	color: white;
+}
+/* caption centrado con fondo verde y letra blanca con margen de 1% */
+caption { 
+	text-align: center;
+	background-color: #354B3C; 
+	color: white;
+	margin: 1%;
+}
+/* tfoot centrado para las 3 celdas, con fondo de color verde y letra de color blanco */
+tfoot tr {
+	text-align: center;
+	background-color: #354B3C; 
+	padding: 15%;
+	color: white;
+}
+
+/* filas pares de la tabla de color naranja claro */
+tbody tr:nth-child(even) {
+	background-color: #e8dfcf;
+}
+
+/* filas impares de la tabla de color beige */
+
+tbody tr:nth-child(odd) {
+	background-color: #fffcf5;
+}
+/* estilo de la cita, fondo blanco y borde izquierdo verde, texto en cursiva */
+blockquote {
+	background-color: white;
+	border-left: 3px solid green;
+	font-style: italic;
+}
+	

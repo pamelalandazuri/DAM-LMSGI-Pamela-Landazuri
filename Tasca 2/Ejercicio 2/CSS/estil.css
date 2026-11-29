@@ -1,0 +1,75 @@
+/* Estilo del encabezado, fondo azul, color del texto blanco, espacio entre titulo y enlaces y margen de texto, que no de fondo  */
+header.flex-container {
+	display: flex; 
+	background-color: #2c3e50;
+	color: white;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+	box-sizing: border-box;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+/* Estilo de los enlaces, alineados a la derecha de la pagina y centrados a la misma altura que el título. Sin viñetas y con un espacio de 30px entre cada enlace */
+ul.flex-container {
+
+	display: flex;
+	text-align: right;
+	justify-content: space-between;
+	gap: 30px;
+	list-style-type: none;
+}
+/* Para establecer más adelante la anchura del Main y del Aside  y que a su vez se vean centrados en la pagina y no apegotonados */
+body.flex-container {
+	display: flex;
+	flex-wrap: wrap;
+	width: 100%;
+	justify-content: space-between;
+	margin: 0;
+
+}
+/* Estilo de los artículos, los he puesto en cajas con sombra y borde izquierdo de color, el texto tiene un margen izquierdo, pero el fondo no.  */
+article {
+	background-color: white;
+	border-left: 4px solid #27ae60;
+	box-shadow: 2px 4px 8px lightgray;
+	padding-left: 15px;
+}
+/* estilo de la lista del aside, se añaden también viñetas (más adelante se le da color a estas)  */
+aside.flex-container {
+	background-color: #ecf0f1;
+	width: 28%;
+	list-style-type: disc;
+
+}
+/* Estilo del main */
+main {
+	background-color: white;
+	width: 70%;
+}
+
+/* Estilo del título del aside y he puesto también un margen izquierdo en el texto pero no en el fondo */
+aside h2 {
+	color: darkgreen;
+	padding-left: 10px;
+}
+/* Para poner las viñetas de la lista del aside de color verde  */
+aside li::marker {
+	color: #27ae60;
+
+}
+/* Estilo del footer para que se vea centrado, en gris claro, con fondo azul */
+footer {
+	text-align: center;
+	background-color: #2c3e50;
+	color: lightgray;
+	width: 100%;
+} 
+/* Estilo de los enlaces cuando el cursor no esta encima de ellos */
+a {
+	color: white;
+}
+/* Estilo de los enlaces al poner el cursor encima */
+a:hover {
+	color: green;
+}

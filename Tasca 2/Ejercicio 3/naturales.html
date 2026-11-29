@@ -1,0 +1,54 @@
+<!-- Declaración del documento siendo HTML, UTF-8, tamaño adaptado al dispositivo y con un icono en la pestaña elegido por nosotros. -->
+<!DOCTYPE html>
+<html lang= "es">
+	<head>
+		<meta charset= "UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Patrimonios naturales españoles" />
+		<link rel="stylesheet" href="css/estil.css" />
+		<link rel="icon" href="imagenes/espana.png" />
+		<title>PATRIMONIOS NATURALES ESPAÑOLES</title>
+	</head>
+<body>
+	<header class="flex-container">
+		<h1> PATRIMONIOS NATURALES ESPAÑOLES </h1>
+<!-- enlaces de navegación, siendo el de "Bienes Naturales" donde nos encontramos, añadimos entonces el atributo aria-current -->
+		<nav>
+			<ul class= "flex-container">
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="culturales.html">Bienes Culturales</a></li>
+				<li><a href="naturales.html" aria-current="page">Bienes Naturales</a></li>
+				<li><a href="recursos.html">Recursos</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main>
+<!-- listado de patrimonios naturales cada uno con su imagen  -->
+		<section>
+			<ul class="flex-container">
+				<li>
+				Parque Nacional de Doñana (Andalucía, 1994)
+					<figure>
+					<img src="imagenes/donana.jpeg" alt="Parque Nacional de Doñana">
+					</figure>
+				</li>
+				<li>
+				Parque Nacional de Garajonay (Canarias, 1986)
+					<figure>
+					<img src="imagenes/garajonay.jpg" alt="Parque Nacional de Garajonay">
+					</figure>
+				</li>
+				<li>
+				Pirineos - Monte Perdido (Aragón/Navarra, 1997)
+					<figure>
+					<img src="imagenes/monteperdido.jpg" alt="Pirineos - Monte Perdido">
+					</figure>
+				</li>
+			</ul>
+		</section>
+	</main>
+	<footer>
+		<a href= "recursos.html">Recursos y enlaces</a>
+	</footer>
+</body>
+</html>

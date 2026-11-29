@@ -1,0 +1,81 @@
+<!-- Declaración del documento siendo HTML, UTF-8, tamaño adaptado al dispositivo y con un icono en la pestaña elegido por nosotros. -->
+<!DOCTYPE html>
+<html lang= "es">
+	<head>
+		<meta charset= "UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Patrimonios culturales españoles" />
+		<link rel="stylesheet" href="css/estil.css" />
+		<link rel="icon" href="imagenes/espana.png" />
+		<title>PATRIMONIOS CULTURALES ESPAÑOLES</title>
+	</head>
+<body>
+	<header class="flex-container">
+		<h1> PATRIMONIOS CULTURALES ESPAÑOLES </h1>
+<!-- enlaces de navegación, siendo el de "Bienes Culturales" donde nos encontramos, añadimos entonces el atributo aria-current -->
+		<nav>
+			<ul class= "flex-container">
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="culturales.html" aria-current="page">Bienes Culturales</a></li>
+				<li><a href="naturales.html">Bienes Naturales</a></li>
+				<li><a href="recursos.html">Recursos</a></li>
+			</ul>
+		</nav>
+	</header>
+	<main>
+<!--Creamos una tabla usando thead para el encabezado, tbody para el cuerpo y tr para las filas, tiene un título caption y un footer para el cual hemos utilizado el atributo colspan que pcupa las 3 columnas para mas adelante centrarlo con CSS-->
+		<section>
+			<table>
+				<caption>Bienes Culturales Españoles</caption>
+				<thead>
+					<tr>
+						<th>Nombre</th>
+						<th>Comunidad</th>
+						<th>Año de declaración</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Cuevas de Altamira</td>
+						<td>Cantabria</td>
+						<td>1985</td>
+					</tr>
+					<tr>
+						<td>Alhambra de Granada</td>
+						<td>Andalucía</td>
+						<td>1984</td>
+					</tr>
+					<tr>
+						<td>Camino de Santiago</td>
+						<td>Galicia</td>
+						<td>1993</td>
+					</tr>
+					<tr>
+						<td>Barrio Gótico</td>
+						<td>Cataluña</td>
+						<td>1984</td>
+					</tr>
+					<tr>
+						<td>Lonja de la Seda</td>
+						<td>Comunidad Valenciana</td>
+						<td>1996</td>
+					</tr>
+					<tr>
+						<td>Ruta de la Plata</td>
+						<td>Varias CCAA</td>
+						<td>Pendiente</td>
+					</tr>
+				</tbody>
+				<tfoot>
+					<tr>
+						<td colspan="3">6 bienes culturales</td>
+					</tr>
+				</tfoot>
+			</table>
+		</section>
+	</main>
+	<footer>
+		<a href= "recursos.html">Recursos y enlaces</a>
+	</footer>
+</body>
+</html>
